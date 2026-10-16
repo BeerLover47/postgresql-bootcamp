@@ -9,3 +9,4 @@ SELECT
     age 
 FROM person
 WHERE address = 'Kazan';
+
