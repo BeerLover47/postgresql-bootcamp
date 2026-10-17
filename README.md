@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/SQL-ANSI_Standard-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL"/>
   <img src="https://img.shields.io/badge/PL%2FpgSQL-Procedural-blue?style=for-the-badge" alt="PL/pgSQL"/>
   <img src="https://img.shields.io/badge/Ubuntu-24.04_LTS-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
-  <img src="https://img.shields.io/badge/School_21-SQL_Bootcamp-00A3FF?style=for-the-badge" alt="School 21"/>
+  <img src="https://img.shields.io/badge/School_21-SQL_Bootcamp-00DB00?style=for-the-badge" alt="School 21"/>
 </p>
 
 Мой репозиторий с решениями и конспектами по курсу SQL в Школе 21.
@@ -29,7 +29,7 @@
 
 | День | Тема | Что изучается | Статус | Код |
 |:---:|:---|:---|:---:|:---:|
-| **Day 00** | Basics | Схема данных, фильтрация WHERE, скалярные подзапросы, CASE | В процессе (6/10) | [day00/](./day00/) |
+| **Day 00** | Basics | Схема данных, фильтрация WHERE, скалярные подзапросы, CASE | 🟢 В процессе (6/10) | [day00/](./day00/) |
 | **Day 01** | Retrieving data | Объединения множеств (UNION, EXCEPT, INTERSECT), простые JOIN | Ожидает | — |
 | **Day 02** | Deep dive into JOINs | Все виды JOIN (INNER, LEFT, RIGHT, FULL, CROSS), обработка NULL | Ожидает | — |
 | **Day 03** | DML | Изменение данных: INSERT, UPDATE, DELETE, последовательности | Ожидает | — |
