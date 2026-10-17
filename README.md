@@ -1,11 +1,11 @@
 # PostgreSQL Bootcamp (School 21)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-16.15-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/SQL-ANSI_Standard-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/PL%2FpgSQL-Procedural-blue?style=for-the-badge" alt="PL/pgSQL"/>
-  <img src="https://img.shields.io/badge/Ubuntu-24.04_LTS-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
-  <img src="https://img.shields.io/badge/School_21-SQL_Bootcamp-00DB00?style=for-the-badge" alt="School 21"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-16.15-1E232A?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=161B22" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/SQL-ANSI_Standard-1E232A?style=for-the-badge&logo=sqlite&logoColor=00599C&labelColor=161B22" alt="SQL"/>
+  <img src="https://img.shields.io/badge/PL%2FpgSQL-Procedural-1E232A?style=for-the-badge&logoColor=4169E1&labelColor=161B22" alt="PL/pgSQL"/>
+  <img src="https://img.shields.io/badge/Ubuntu-24.04_LTS-1E232A?style=for-the-badge&logo=ubuntu&logoColor=E95420&labelColor=161B22" alt="Ubuntu"/>
+  <img src="https://img.shields.io/badge/School_21-SQL_Bootcamp-00873E?style=for-the-badge&labelColor=161B22" alt="School 21"/>
 </p>
 
 Мой репозиторий с решениями и конспектами по курсу SQL в Школе 21.
