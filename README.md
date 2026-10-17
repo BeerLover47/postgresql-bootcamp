@@ -2,10 +2,10 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/PostgreSQL-16.15-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/SQL-ANSI%20Standard-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/SQL-ANSI_Standard-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL"/>
   <img src="https://img.shields.io/badge/PL%2FpgSQL-Procedural-blue?style=for-the-badge" alt="PL/pgSQL"/>
-  <img src="https://img.shields.io/badge/Ubuntu-24.04%20LTS-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
-  <img src="https://img.shields.io/badge/School%2021-SQL%20Bootcamp-00A3FF?style=for-the-badge" alt="School 21"/>
+  <img src="https://img.shields.io/badge/Ubuntu-24.04_LTS-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+  <img src="https://img.shields.io/badge/School_21-SQL_Bootcamp-00A3FF?style=for-the-badge" alt="School 21"/>
 </p>
 
 ## 👤 Разработчик
