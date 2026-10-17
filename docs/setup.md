@@ -71,7 +71,7 @@ psql -d postgres
 createdb school21
 
 # Накатываем структуру таблиц и тестовые данные:
-psql -d school21 -f /home/dev/school21/SQLB1_Basics_ID_574086-1/materials/model.sql
+psql -d school21 -f materials/model.sql
 
 # Проверяем список таблиц:
 psql -d school21 -c "\dt"
