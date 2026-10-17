@@ -179,3 +179,4 @@ SELECT 'I''m learning PostgreSQL';
 | **ex07** | `day00_ex07.sql` | Сегментация интервалов возраста через `CASE WHEN`. |
 | **ex08** | `day00_ex08.sql` | Арифметические операции в `WHERE` (проверка четности `id % 2 = 0`). |
 | **ex09** | `day00_ex09.sql` | Подзапросы в секции `FROM` (производные таблицы / Derived Tables). |
+

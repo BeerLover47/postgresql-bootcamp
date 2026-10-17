@@ -118,3 +118,4 @@ psql -d school21
 # Запуск скрипта из командной строки:
 psql -d school21 -f path/to/query.sql
 ```
+
