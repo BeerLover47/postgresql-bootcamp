@@ -15,3 +15,4 @@ NATURAL JOIN (
     FROM person_order
 ) AS order_date
 ORDER BY order_date ASC, person_information ASC;
+

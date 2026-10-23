@@ -20,3 +20,4 @@ WHERE NOT EXISTS (
     FROM person_visits 
     WHERE person_visits.pizzeria_id = pizzeria.id
 );
+

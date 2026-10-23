@@ -14,3 +14,4 @@ SELECT
     person_id 
 FROM person_visits
 ORDER BY action_date ASC, person_id DESC;
+

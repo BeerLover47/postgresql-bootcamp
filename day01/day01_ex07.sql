@@ -11,3 +11,4 @@ FROM person
 JOIN person_order 
     ON person.id = person_order.person_id
 ORDER BY order_date ASC, person_information ASC;
+
