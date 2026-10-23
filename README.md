@@ -20,8 +20,10 @@
 ## Структура репозитория
 
 * `day00/` — решения задач первого дня (базовый синтаксис, фильтрация, подзапросы).
+* `day01/` — решения задач второго дня (множества UNION, EXCEPT, INTERSECT, JOIN, subqueries).
 * `docs/setup.md` — как быстро настроить PostgreSQL в WSL2, сделать беспарольный вход и подключить базу к VS Code.
 * `docs/day00_basics.md` — заметки по первому дню: схема пиццерии, порядок выполнения SELECT, трёхзначная логика с NULL.
+* `docs/day01_retrieving_data.md` — заметки по второму дню: реляционные операции над множествами, INNER/CROSS/NATURAL JOIN, NOT IN vs NOT EXISTS.
 
 ---
 
@@ -30,7 +32,7 @@
 | День | Тема | Что изучается | Статус | Код |
 |:---:|:---|:---|:---:|:---:|
 | **Day 00** | Basics | Схема данных, фильтрация WHERE, скалярные подзапросы, CASE | ✅ Завершён (10/10) | [day00/](./day00/) |
-| **Day 01** | Retrieving data | Объединения множеств (UNION, EXCEPT, INTERSECT), простые JOIN | Ожидает | — |
+| **Day 01** | Retrieving data | Объединения множеств (UNION, EXCEPT, INTERSECT), простые JOIN | ✅ Завершён (11/11) | [day01/](./day01/) |
 | **Day 02** | Deep dive into JOINs | Все виды JOIN (INNER, LEFT, RIGHT, FULL, CROSS), обработка NULL | Ожидает | — |
 | **Day 03** | DML | Изменение данных: INSERT, UPDATE, DELETE, последовательности | Ожидает | — |
 | **Day 04** | Snapshots | Представления (VIEW) и материализованные представления | Ожидает | — |
