@@ -67,14 +67,14 @@ psql -d postgres
 ## 4. Инициализация базы данных и схемы `model.sql`
 
 ```bash
-# Создаем рабочую базу данных school21:
-createdb school21
+# Создаем рабочую базу данных pizza_db:
+createdb pizza_db
 
 # Накатываем структуру таблиц и тестовые данные:
-psql -d school21 -f materials/model.sql
+psql -d pizza_db -f materials/model.sql
 
 # Проверяем список таблиц:
-psql -d school21 -c "\dt"
+psql -d pizza_db -c "\dt"
 ```
 
 В выводе должны появиться 5 основных таблиц:
@@ -95,7 +95,7 @@ psql -d school21 -c "\dt"
    - **Port:** `5432`
    - **User:** `dev`
    - **Password:** `dev`
-   - **Database:** `school21`
+   - **Database:** `pizza_db`
 3. Выполнять запросы из `.sql` файлов можно сочетанием клавиш `Ctrl + Enter` (или кнопкой `Run Query` над блоком кода).
 
 ---
@@ -104,7 +104,7 @@ psql -d school21 -c "\dt"
 
 ```bash
 # Подключение к базе данных:
-psql -d school21
+psql -d pizza_db
 
 # Метакоманды внутри psql:
 \dt                 # Список всех таблиц
@@ -116,6 +116,6 @@ psql -d school21
 \q                  # Выход из консоли
 
 # Запуск скрипта из командной строки:
-psql -d school21 -f path/to/query.sql
+psql -d pizza_db -f path/to/query.sql
 ```
 

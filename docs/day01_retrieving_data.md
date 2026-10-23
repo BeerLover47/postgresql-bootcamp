@@ -1,8 +1,7 @@
 # Day 01 — Операции над множествами и соединения (JOINs)
 
 > **Автор:** Vladislav ([@BeerLover47](https://github.com/BeerLover47))  
-> **Школа 21:** `cecilqua`  
-> **Модуль:** Day 01 — Retrieving data
+> **Модуль:** Day 01 — Retrieving Data (Set Operations & Joins)
 
 Конспект по операциям реляционной алгебры, объединению выборок, типам `JOIN` и оптимизации предикатов `NOT IN` vs `NOT EXISTS`.
 

@@ -1,19 +1,18 @@
-# PostgreSQL Bootcamp (School 21)
+# PostgreSQL Bootcamp & Practical Database Engineering
 
 <p align="center">
   <a href="#"><img src="https://img.shields.io/badge/PostgreSQL-16.15-1E232A?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=161B22" alt="PostgreSQL"/></a>
   <a href="#"><img src="https://img.shields.io/badge/SQL-ANSI_Standard-1E232A?style=for-the-badge&logo=sqlite&logoColor=00599C&labelColor=161B22" alt="SQL"/></a>
   <a href="#"><img src="https://img.shields.io/badge/PL%2FpgSQL-Procedural-1E232A?style=for-the-badge&logoColor=4169E1&labelColor=161B22" alt="PL/pgSQL"/></a>
   <a href="#"><img src="https://img.shields.io/badge/Ubuntu-24.04_LTS-1E232A?style=for-the-badge&logo=ubuntu&logoColor=E95420&labelColor=161B22" alt="Ubuntu"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/School_21-SQL_Bootcamp-00873E?style=for-the-badge&labelColor=161B22" alt="School 21"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Database_Design-Relational_Model-00873E?style=for-the-badge&labelColor=161B22" alt="Database Design"/></a>
 </p>
 
-Мой репозиторий с решениями и конспектами по курсу SQL в Школе 21.
+Практический репозиторий с решением инженерных задач, проектированием схемы данных, оптимизацией запросов и глубокими конспектами по PostgreSQL и реляционным СУБД.
 
 Все задачи делаю на PostgreSQL 16 в WSL2 на Ubuntu 24.04. Сюда складываю готовые `.sql` файлы по дням, инструкцию по настройке базы и короткие заметки по теории, чтобы быстро освежать детали в памяти.
 
 * **Автор:** Vladislav ([@BeerLover47](https://github.com/BeerLover47))
-* **Ник в Школе 21:** `cecilqua`
 
 ---
 

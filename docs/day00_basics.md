@@ -1,8 +1,7 @@
 # Day 00 — Реляционная модель и базовый SQL
 
 > **Автор:** Vladislav ([@BeerLover47](https://github.com/BeerLover47))  
-> **Школа 21:** `cecilqua`  
-> **Модуль:** Day 00 — Basics
+> **Модуль:** Day 00 — Basics (Relational Model & SQL Fundamentals)
 
 Мой конспект по первому дню интенсива. Зафиксировал здесь схему таблиц, порядок выполнения SELECT внутри PostgreSQL и частые грабли с NULL и подзапросами.
 
