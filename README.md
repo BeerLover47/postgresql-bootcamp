@@ -18,11 +18,13 @@
 
 ## Структура репозитория
 
-* `day00/` — решения задач первого дня (базовый синтаксис, фильтрация, подзапросы).
-* `day01/` — решения задач второго дня (множества UNION, EXCEPT, INTERSECT, JOIN, subqueries).
-* `docs/setup.md` — как быстро настроить PostgreSQL в WSL2, сделать беспарольный вход и подключить базу к VS Code.
-* `docs/day00_basics.md` — заметки по первому дню: схема пиццерии, порядок выполнения SELECT, трёхзначная логика с NULL.
-* `docs/day01_retrieving_data.md` — заметки по второму дню: реляционные операции над множествами, INNER/CROSS/NATURAL JOIN, NOT IN vs NOT EXISTS.
+* `day00/` — решения модуля **Day 00** (Basics: схема данных, фильтрация WHERE, скалярные подзапросы, CASE).
+* `day01/` — решения модуля **Day 01** (Retrieving Data: множества UNION, EXCEPT, INTERSECT, базовые JOIN).
+* `day02/` — решения модуля **Day 02** (Deep dive into JOINs: все виды соединений, CTE, Self-Join, COALESCE).
+* `docs/setup.md` — руководство по настройке окружения: PostgreSQL 16 в WSL2, беспарольный доступ `psql` и интеграция с VS Code.
+* `docs/day00_basics.md` — конспект по **Day 00**: сквозная схема пиццерии, физический порядок выполнения SELECT, трёхзначная логика (3VL).
+* `docs/day01_retrieving_data.md` — конспект по **Day 01**: операции над множествами, CROSS/INNER/NATURAL JOIN, оптимизация NOT IN vs NOT EXISTS.
+* `docs/day02_deep_dive_into_joins.md` — конспект по **Day 02**: физика соединений (Nested Loop, Hash/Merge Join), Anti-Join, generate_series, FULL JOIN, CTE и Self-Join.
 
 ---
 
