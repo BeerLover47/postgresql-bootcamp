@@ -16,3 +16,4 @@ FROM (
 FULL JOIN person ON person.id = result_visit.person_id
 FULL JOIN pizzeria ON pizzeria.id = result_visit.pizzeria_id
 ORDER BY person_name, visit_date, pizzeria_name;
+

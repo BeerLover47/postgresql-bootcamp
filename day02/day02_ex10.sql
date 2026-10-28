@@ -13,3 +13,4 @@ JOIN person p2
     ON p2.address = p1.address 
    AND p1.id > p2.id
 ORDER BY person_name1, person_name2, common_address;
+

@@ -16,3 +16,4 @@ SELECT
 FROM p_name
 JOIN pizzeria ON pizzeria.id = p_name.pizzeria_id
 ORDER BY pizza_name, pizzeria_name;
+

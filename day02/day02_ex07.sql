@@ -12,3 +12,4 @@ JOIN menu ON pizzeria.id = menu.pizzeria_id
 WHERE visit_date = '2022-01-08'
   AND price < 800
   AND person.name = 'Dmitriy';
+

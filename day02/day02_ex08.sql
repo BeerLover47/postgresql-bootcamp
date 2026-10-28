@@ -20,3 +20,4 @@ FROM c
 JOIN person_order ON person_order.person_id = c.id
 JOIN p ON person_order.menu_id = p.pizza
 ORDER BY c.name DESC;
+

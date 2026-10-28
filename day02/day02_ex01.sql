@@ -12,3 +12,4 @@ LEFT JOIN person_visits
    AND (person_id = 1 OR person_id = 2)
 WHERE visit_date IS NULL
 ORDER BY missing_date;
+
