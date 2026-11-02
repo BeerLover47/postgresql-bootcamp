@@ -20,11 +20,13 @@
 
 * `day00/` — решения модуля **Day 00** (Basics: схема данных, фильтрация WHERE, скалярные подзапросы, CASE).
 * `day01/` — решения модуля **Day 01** (Retrieving Data: множества UNION, EXCEPT, INTERSECT, базовые JOIN).
-* `day02/` — решения модуля **Day 02** (Deep dive into JOINs: все виды соединений, CTE, Self-Join, COALESCE).
+* `day02/` — решения модуля **Day 02** (JOINs: все виды соединений, CTE, Self-Join, COALESCE).
+* `day03/` — решения модуля **Day 03** (DML: вставка INSERT, обновление UPDATE, удаление DELETE, generate_series).
 * `docs/setup.md` — руководство по настройке окружения: PostgreSQL 16 в WSL2, беспарольный доступ `psql` и интеграция с VS Code.
 * `docs/day00_basics.md` — конспект по **Day 00**: сквозная схема пиццерии, физический порядок выполнения SELECT, трёхзначная логика (3VL).
 * `docs/day01_retrieving_data.md` — конспект по **Day 01**: операции над множествами, CROSS/INNER/NATURAL JOIN, оптимизация NOT IN vs NOT EXISTS.
-* `docs/day02_deep_dive_into_joins.md` — конспект по **Day 02**: физика соединений (Nested Loop, Hash/Merge Join), Anti-Join, generate_series, FULL JOIN, CTE и Self-Join.
+* `docs/day02_joins.md` — конспект по **Day 02**: виды соединений, поиск пропусков через Anti-Join и generate_series, FULL JOIN, CTE и Self-Join.
+* `docs/day03_dml.md` — конспект по **Day 03**: синтаксис INSERT/UPDATE/DELETE, генерация рядов данных, порядок удаления и целостность FK.
 
 ---
 
@@ -34,8 +36,8 @@
 |:---:|:---|:---|:---:|:---:|
 | **Day 00** | Basics | Схема данных, фильтрация WHERE, скалярные подзапросы, CASE | ✅ Завершён (10/10) | [day00/](./day00/) |
 | **Day 01** | Retrieving data | Объединения множеств (UNION, EXCEPT, INTERSECT), простые JOIN | ✅ Завершён (11/11) | [day01/](./day01/) |
-| **Day 02** | Deep dive into JOINs | Все виды JOIN (INNER, LEFT, FULL), Anti-Join, CTE, Self-Join, COALESCE | ✅ Завершён (11/11) | [day02/](./day02/) · [Конспект](./docs/day02_deep_dive_into_joins.md) |
-| **Day 03** | DML | Изменение данных: INSERT, UPDATE, DELETE, последовательности | Ожидает | — |
+| **Day 02** | JOINs & CTE | Все виды JOIN (INNER, LEFT, FULL), Anti-Join, CTE, Self-Join, COALESCE | ✅ Завершён (11/11) | [day02/](./day02/) · [Конспект](./docs/day02_joins.md) |
+| **Day 03** | DML | Изменение данных: INSERT, UPDATE, DELETE, последовательности | ✅ Завершён (14/14) | [day03/](./day03/) · [Конспект](./docs/day03_dml.md) |
 | **Day 04** | Snapshots | Представления (VIEW) и материализованные представления | Ожидает | — |
 | **Team 01** | Salesman problem | Задача коммивояжера, рекурсивные CTE (WITH RECURSIVE) | Ожидает | — |
 | **Day 05** | Database index | Индексы (B-Tree, GiST), анализ планов запросов (EXPLAIN ANALYZE) | Ожидает | — |
