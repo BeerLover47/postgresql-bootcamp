@@ -22,11 +22,15 @@
 * `day01/` — решения модуля **Day 01** (Retrieving Data: множества UNION, EXCEPT, INTERSECT, базовые JOIN).
 * `day02/` — решения модуля **Day 02** (JOINs: все виды соединений, CTE, Self-Join, COALESCE).
 * `day03/` — решения модуля **Day 03** (DML: вставка INSERT, обновление UPDATE, удаление DELETE, generate_series).
+* `day04/` — решения модуля **Day 04** (Snapshots: представления VIEW, материализованные представления MATERIALIZED VIEW, REFRESH).
+* `team00/` — решения командного проекта **Team 00** (Salesman Problem: рекурсивные CTE WITH RECURSIVE, моделирование графов).
 * `docs/setup.md` — руководство по настройке окружения: PostgreSQL 16 в WSL2, беспарольный доступ `psql` и интеграция с VS Code.
 * `docs/day00_basics.md` — конспект по **Day 00**: сквозная схема пиццерии, физический порядок выполнения SELECT, трёхзначная логика (3VL).
 * `docs/day01_retrieving_data.md` — конспект по **Day 01**: операции над множествами, CROSS/INNER/NATURAL JOIN, оптимизация NOT IN vs NOT EXISTS.
 * `docs/day02_joins.md` — конспект по **Day 02**: виды соединений, поиск пропусков через Anti-Join и generate_series, FULL JOIN, CTE и Self-Join.
 * `docs/day03_dml.md` — конспект по **Day 03**: синтаксис INSERT/UPDATE/DELETE, генерация рядов данных, порядок удаления и целостность FK.
+* `docs/day04_snapshots.md` — конспект по **Day 04**: VIEW vs MATERIALIZED VIEW, их обновление, симметрическая разность и генерация дат.
+* `docs/team00_tsp_recursion.md` — конспект по **Team 00**: рекурсивные запросы WITH RECURSIVE, обход графов, паттерн двух CTE и прикладное применение в DevOps.
 
 ---
 
@@ -38,11 +42,11 @@
 | **Day 01** | Retrieving data | Объединения множеств (UNION, EXCEPT, INTERSECT), простые JOIN | ✅ Завершён (11/11) | [day01/](./day01/) |
 | **Day 02** | JOINs & CTE | Все виды JOIN (INNER, LEFT, FULL), Anti-Join, CTE, Self-Join, COALESCE | ✅ Завершён (11/11) | [day02/](./day02/) · [Конспект](./docs/day02_joins.md) |
 | **Day 03** | DML | Изменение данных: INSERT, UPDATE, DELETE, последовательности | ✅ Завершён (14/14) | [day03/](./day03/) · [Конспект](./docs/day03_dml.md) |
-| **Day 04** | Snapshots | Представления (VIEW) и материализованные представления | Ожидает | — |
-| **Team 01** | Salesman problem | Задача коммивояжера, рекурсивные CTE (WITH RECURSIVE) | Ожидает | — |
+| **Day 04** | Snapshots | Представления (VIEW) и материализованные представления | ✅ Завершён (9/9) | [day04/](./day04/) · [Конспект](./docs/day04_snapshots.md) |
+| **Team 00** | Salesman problem | Задача коммивояжера, рекурсивные CTE (WITH RECURSIVE) | ✅ Завершён (2/2) | [team00/](./team00/) · [Конспект](./docs/team00_tsp_recursion.md) |
 | **Day 05** | Database index | Индексы (B-Tree, GiST), анализ планов запросов (EXPLAIN ANALYZE) | Ожидает | — |
 | **Day 06** | Integrating features | Нормализация (1NF–3NF), внешние ключи и каскадные удаления | Ожидает | — |
 | **Day 07** | OLAP | Аналитические запросы, оконные функции, GROUPING SETS, ROLLUP | Ожидает | — |
 | **Day 08** | Isolation levels | Транзакции (ACID), уровни изоляции, блокировки и дедлоки | Ожидает | — |
 | **Day 09** | Functions and procs | Язык PL/pgSQL, свои функции, хранимые процедуры и триггеры | Ожидает | — |
-| **Team 02** | Warehouse fundamentals | Основы DWH, схемы звезда/снежинка, витрины данных | Ожидает | — |
+| **Team 01** | Warehouse fundamentals | Основы DWH, схемы звезда/снежинка, витрины данных | Ожидает | — |
