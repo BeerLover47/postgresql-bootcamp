@@ -49,7 +49,7 @@
 | **Day 04** | Snapshots | Представления (VIEW) и материализованные представления | ✅ Завершён (9/9) | [day04/](./day04/) · [Конспект](./docs/day04_snapshots.md) |
 | **Team 00** | Salesman problem | Задача коммивояжера, рекурсивные CTE (WITH RECURSIVE) | ✅ Завершён (2/2) | [team00/](./team00/) · [Конспект](./docs/team00_tsp_recursion.md) |
 | **Day 05** | Database index | Индексы (B-Tree, GiST), анализ планов запросов (EXPLAIN ANALYZE) | ✅ Завершён (7/7) | [day05/](./day05/) · [Конспект](./docs/day05_indexes.md) |
-| **Day 06** | Integrating features | Нормализация (1NF–3NF), внешние ключи и каскадные удаления | ✅ Завершён (7/7) | [day06/](./day06/) · [Конспект](./docs/day06_integration.md) |
+| **Day 06** | Integrating features | Внедрение таблицы скидок, целостность (CHECK, DEFAULT), SEQUENCE, COMMENT ON | ✅ Завершён (7/7) | [day06/](./day06/) · [Конспект](./docs/day06_integration.md) |
 | **Day 07** | OLAP | Аналитические запросы, оконные функции, GROUPING SETS, ROLLUP | Ожидает | — |
 | **Day 08** | Isolation levels | Транзакции (ACID), уровни изоляции, блокировки и дедлоки | Ожидает | — |
 | **Day 09** | Functions and procs | Язык PL/pgSQL, свои функции, хранимые процедуры и триггеры | Ожидает | — |
