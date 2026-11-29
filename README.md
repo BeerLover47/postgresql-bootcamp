@@ -26,6 +26,7 @@
 * `team00/` — решения командного проекта **Team 00** (Salesman Problem: рекурсивные CTE WITH RECURSIVE, моделирование графов).
 * `day05/` — решения модуля **Day 05** (Database Index: B-Tree индексы, EXPLAIN ANALYZE, функциональные, составные и частичные индексы).
 * `day06/` — решения модуля **Day 06** (Integrating Features: проектирование таблицы скидок, внешние ключи, CHECK, SEQUENCE).
+* `day07/` — решения модуля **Day 07** (OLAP: агрегатные функции COUNT/AVG/MIN/MAX, GROUP BY, HAVING, приведение типов).
 * `docs/setup.md` — руководство по настройке окружения: PostgreSQL 16 в WSL2, беспарольный доступ `psql` и интеграция с VS Code.
 * `docs/day00_basics.md` — конспект по **Day 00**: сквозная схема пиццерии, физический порядок выполнения SELECT, трёхзначная логика (3VL).
 * `docs/day01_retrieving_data.md` — конспект по **Day 01**: операции над множествами, CROSS/INNER/NATURAL JOIN, оптимизация NOT IN vs NOT EXISTS.
@@ -35,6 +36,7 @@
 * `docs/team00_tsp_recursion.md` — конспект по **Team 00**: рекурсивные запросы WITH RECURSIVE, обход графов, паттерн двух CTE и прикладное применение в DevOps.
 * `docs/day05_indexes.md` — конспект по **Day 05**: B-Tree индексы, чтение планов EXPLAIN ANALYZE, Index Scan vs Seq Scan.
 * `docs/day06_integration.md` — конспект по **Day 06**: интеграция новой таблицы скидок, ограничения CHECK, ROW_NUMBER и SEQUENCE.
+* `docs/day07_olap.md` — конспект по **Day 07**: агрегатные функции, фильтрация групп HAVING, объединение статистики и явное приведение типов.
 
 ---
 
@@ -50,7 +52,7 @@
 | **Team 00** | Salesman problem | Задача коммивояжера, рекурсивные CTE (WITH RECURSIVE) | ✅ Завершён (2/2) | [team00/](./team00/) · [Конспект](./docs/team00_tsp_recursion.md) |
 | **Day 05** | Database index | B-Tree индексы, функциональные, составные и частичные индексы, EXPLAIN ANALYZE | ✅ Завершён (7/7) | [day05/](./day05/) · [Конспект](./docs/day05_indexes.md) |
 | **Day 06** | Integrating features | Внедрение таблицы скидок, целостность (CHECK, DEFAULT), SEQUENCE, COMMENT ON | ✅ Завершён (7/7) | [day06/](./day06/) · [Конспект](./docs/day06_integration.md) |
-| **Day 07** | OLAP | Агрегатные функции (COUNT, AVG, MIN, MAX), GROUP BY, фильтрация HAVING, метрики | Ожидает | — |
+| **Day 07** | OLAP | Агрегатные функции (COUNT, AVG, MIN, MAX), GROUP BY, фильтрация HAVING, метрики | ✅ Завершён (10/10) | [day07/](./day07/) · [Конспект](./docs/day07_olap.md) |
 | **Day 08** | Isolation levels | Транзакции (ACID), уровни изоляции, блокировки и дедлоки | Ожидает | — |
 | **Day 09** | Functions and procs | Язык PL/pgSQL, свои функции, хранимые процедуры и триггеры | Ожидает | — |
 | **Team 01** | Warehouse fundamentals | Основы DWH, схемы звезда/снежинка, витрины данных | Ожидает | — |
